@@ -56,6 +56,24 @@ Department and Payer mapping data is maintained in separate reference worksheets
 3. **AR Aging Analysis** — outstanding receivables by aging bucket, department and payer, including balances aged over 90 days.
 4. **Department Performance** — department-level billing, allowed amounts, collections, outstanding AR, net collection ratio, collection efficiency and first-pass acceptance.
 
+### Dashboard previews
+
+#### Executive Revenue Overview
+
+![Executive Revenue Overview](screenshots/executive_revenue_overview.png)
+
+#### Claims & Denial Analytics
+
+![Claims & Denial Analytics](screenshots/claims_denial_analytics.png)
+
+#### AR Aging Analysis
+
+![AR Aging Analysis](screenshots/ar_aging_analysis.png)
+
+#### Department Performance
+
+![Department Performance](screenshots/department_performance.png)
+
 ## Key financial results
 
 | KPI | Result |
@@ -81,7 +99,7 @@ Outstanding AR is calculated at claim level as the sum of positive remaining cla
 hospital-revenue-cycle-command-center/
 ├── README.md
 ├── Hospital_Revenue_Cycle_Command_Center_Portfolio.xlsx
-├── Hospital_Revenue_Cycle_Command_Center_Portfolio.zip
+├── Hospital_Revenue_Cycle_Portfolio.zip
 └── screenshots/
     ├── executive_revenue_overview.png
     ├── claims_denial_analytics.png
@@ -93,7 +111,7 @@ hospital-revenue-cycle-command-center/
 
 The workbook uses a Power Query text parameter named `p_RawDataRoot`. To refresh the project on another computer:
 
-1. Download and extract `Hospital_Revenue_Cycle_Command_Center_Portfolio.zip`.
+1. Download and extract `Hospital_Revenue_Cycle_Portfolio.zip`.
 2. Locate the `01_raw_data/Hospital_Revenue_Cycle_Raw_Data` folder within the extracted package.
 3. Open the workbook in Microsoft Excel 2021.
 4. Set `p_RawDataRoot` to the extracted `Hospital_Revenue_Cycle_Raw_Data` folder path, including the trailing path separator.
