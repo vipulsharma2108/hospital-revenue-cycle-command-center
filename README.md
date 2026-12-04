@@ -81,15 +81,7 @@ Outstanding AR is calculated at claim level as the sum of positive remaining cla
 hospital-revenue-cycle-command-center/
 ├── README.md
 ├── Hospital_Revenue_Cycle_Command_Center_Portfolio.xlsx
-├── 01_raw_data/
-│   └── Hospital_Revenue_Cycle_Raw_Data/
-│       ├── 01_Encounters/
-│       ├── 02_Billing/
-│       ├── 03_Claims/
-│       ├── 04_Payments/
-│       └── 05_Reference_Maps/
-│           ├── Department_Map.csv
-│           └── Payer_Map.csv
+├── Hospital_Revenue_Cycle_Raw_Data.zip
 └── screenshots/
     ├── executive_revenue_overview.png
     ├── claims_denial_analytics.png
@@ -101,7 +93,7 @@ hospital-revenue-cycle-command-center/
 
 The workbook uses a Power Query text parameter named `p_RawDataRoot`. To refresh the project on another computer:
 
-1. Extract the `01_raw_data` folder while preserving its internal folder names and CSV filenames.
+1. Download and extract `Hospital_Revenue_Cycle_Raw_Data.zip`.
 2. Open the workbook in Microsoft Excel 2021.
 3. Set `p_RawDataRoot` to the extracted `Hospital_Revenue_Cycle_Raw_Data` folder path, including the trailing path separator.
 4. Select **Data → Refresh All**.
@@ -111,7 +103,7 @@ The workbook relies on Excel features including Power Query and the Power Pivot 
 
 ## Project files
 
-The Excel workbook, raw-data source package and dashboard screenshots will be added to this repository.
+The workbook, synthetic raw-data ZIP archive and four dashboard screenshots are the intended portfolio assets. The raw-data ZIP can be extracted locally to refresh the workbook.
 
 ## Disclaimer
 
