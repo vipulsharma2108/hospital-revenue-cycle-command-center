@@ -81,7 +81,7 @@ Outstanding AR is calculated at claim level as the sum of positive remaining cla
 hospital-revenue-cycle-command-center/
 ├── README.md
 ├── Hospital_Revenue_Cycle_Command_Center_Portfolio.xlsx
-├── Hospital_Revenue_Cycle_Raw_Data.zip
+├── Hospital_Revenue_Cycle_Command_Center_Portfolio.zip
 └── screenshots/
     ├── executive_revenue_overview.png
     ├── claims_denial_analytics.png
@@ -93,17 +93,18 @@ hospital-revenue-cycle-command-center/
 
 The workbook uses a Power Query text parameter named `p_RawDataRoot`. To refresh the project on another computer:
 
-1. Download and extract `Hospital_Revenue_Cycle_Raw_Data.zip`.
-2. Open the workbook in Microsoft Excel 2021.
-3. Set `p_RawDataRoot` to the extracted `Hospital_Revenue_Cycle_Raw_Data` folder path, including the trailing path separator.
-4. Select **Data → Refresh All**.
-5. Validate the four cleaned-table row counts and the financial control totals.
+1. Download and extract `Hospital_Revenue_Cycle_Command_Center_Portfolio.zip`.
+2. Locate the `01_raw_data/Hospital_Revenue_Cycle_Raw_Data` folder within the extracted package.
+3. Open the workbook in Microsoft Excel 2021.
+4. Set `p_RawDataRoot` to the extracted `Hospital_Revenue_Cycle_Raw_Data` folder path, including the trailing path separator.
+5. Select **Data → Refresh All**.
+6. Validate the four cleaned-table row counts and the financial control totals.
 
 The workbook relies on Excel features including Power Query and the Power Pivot Data Model.
 
 ## Project files
 
-The workbook, synthetic raw-data ZIP archive and four dashboard screenshots are the intended portfolio assets. The raw-data ZIP can be extracted locally to refresh the workbook.
+The workbook, full synthetic portfolio ZIP package and four dashboard screenshots are the intended portfolio assets. The ZIP package contains the workbook and its raw-data folder for convenient local setup.
 
 ## Disclaimer
 
